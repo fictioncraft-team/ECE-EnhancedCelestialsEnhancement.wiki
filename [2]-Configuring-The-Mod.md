@@ -11,6 +11,7 @@ Now you can start configuring the json config.
       "name": "minecraft:cow",
 
       //On this line, you should be using the name or the registry name of the entity that you want to modify. eg: minecraft:cow or just cow.
+      //Also, if you want to add all the entities from a mod, you can do `*modid`, it will add all the entities from that mod
 
 
       "whitelist": true,
