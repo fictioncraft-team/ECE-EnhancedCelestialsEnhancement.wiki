@@ -96,4 +96,4 @@ Now you can start configuring the json config.
 
   ]
 
-}```
+}
