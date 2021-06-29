@@ -1,6 +1,6 @@
 Now you can start configuring the json config.
 
-```
+```javascript
 {
  //this array is for modification that happens in bloodmoon
 
