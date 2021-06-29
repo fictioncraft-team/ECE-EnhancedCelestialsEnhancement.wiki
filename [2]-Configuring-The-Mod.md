@@ -1,8 +1,8 @@
 Now you can start configuring the json config.
 
-```json
+```
 {
-  #this array is for modification that happens in bloodmoon
+ //this array is for modification that happens in bloodmoon
 
   "blood": [
 
