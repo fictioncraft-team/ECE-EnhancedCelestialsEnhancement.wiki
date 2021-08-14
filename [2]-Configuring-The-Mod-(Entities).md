@@ -28,6 +28,11 @@ Now you can start configuring the json config.
 
       //On this line, true means it will cancel original drops of the mob, drop the specified drop(s) only.
 
+      "experienceToDrop": 10,
+      //the amount of experience to drop. If removeOriginalXPDrop is true, this is the amount to drop, if false, this amount will be added to the original amount
+
+      "removeOriginalXPDrop": true,
+
 
       "drops": [
 
